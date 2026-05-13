@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Login Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <video autoplay muted loop id="main-bg">
+        <source src="shahd.mp4" type="video/mp4">
+    </video>
+
+    <input type="checkbox" id="chk" aria-hidden="true">
+
+    <div class="container">
+        
+        <div class="video-overlay">
+            <video autoplay muted loop>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="form-box login">
+            <h2>Login</h2>
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="Username" required>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" placeholder="Password" required>
+            </div>
+            
+            <button class="submit-btn">LOGIN</button>
+
+            <div class="social-login">
+                <p class="social-text">or login with social platforms</p>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fab fa-google"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <p class="register-text">Don't have an account? <label for="chk">Register Now</label></p>
+        </div>
+
+        <div class="form-box signup">
+            <h2>Registration</h2>
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="Username" required>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" placeholder="Email" required>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" placeholder="Password" required>
+            </div>
+            
+            <button class="submit-btn">REGISTER</button>
+
+            <div class="social-login">
+                <p class="social-text">or register with social platforms</p>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fab fa-google"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <p class="register-text">Already have an account? <label for="chk">Login Now</label></p>
+        </div>
+
+    </div>
+
+</body>
+</html>
